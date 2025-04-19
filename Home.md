@@ -3,7 +3,7 @@
 AquaLickXV is a custom theme, forked from [AquaLickX](https://github.com/VisualisationExpo/AquaLickX-SequoiaEdition) by [VisualisationExpo](https://github.com/VisualisationExpo/). 
 The main objective is to expand support for other macOS versions.
 
-### [Installation](Installation)
-### Uninstallation
+### [Installing](Installation)
+### [Uninstalling](Removal)
 
 
