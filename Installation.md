@@ -1,6 +1,6 @@
 # Installation
-
-To install the theme:
+There are two ways to install AquaLickXV. One way is to use an automated `install.sh` script that will automatically install the theme. If you're afraid of running executables, you can manually install it.
+## Automated Installation
 1. Download & unzip the project files
 2. Make sure you have disabled SIP!
 3. Open Terminal. Type the following: (replace `/path/to/files` with the path to the folder. Normally it'll be something like ~/Downloads/AquaLickXV-main. )
@@ -11,9 +11,10 @@ chmod +x install.sh
 ```
 3. All files should be automatically copied to the locations
 
+**Important!** In case you are considering uninstalling AquaLickXV in the future, please do not remove the AquaLickXV folder or the `bkup` folder inside!
+
 ## Manual Installation
-In case you're afraid of running executables, you can manually install it as well.<br />
-Make sure you're on a supported macOS version! Currently, only 15.5 and 12.7.4 are supported.
+Make sure you're using a supported macOS version! Currently, only 15.5 and 12.7.4 are supported.
 1. Download & unzip the project files
 2. Make sure you have disabled SIP!
 3. In the terminal, get the output of `mount` and remember the disk ID (the /dev/disk?s?, without a possible second s? postfix) of the drive mounted on /. This will usually be the first output line.
