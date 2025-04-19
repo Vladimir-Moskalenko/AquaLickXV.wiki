@@ -9,7 +9,7 @@ cd /path/to/files
 chmod +x install.sh
 ./install.sh
 ```
-3. All files should be automatically copied to the locations
+4. All files should be automatically copied to the locations
 
 **Important!** In case you are considering uninstalling AquaLickXV in the future, please do not remove the AquaLickXV folder or the `bkup` folder inside!
 
