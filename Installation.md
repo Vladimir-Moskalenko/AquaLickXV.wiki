@@ -1,3 +1,4 @@
+# Installation
 There are two ways to install AquaLickXV. One way is to use an automated `install.sh` script that will automatically install the theme. If you're afraid of running executables, you can manually install it.
 ## Automated Installation
 1. Download & unzip the project files
