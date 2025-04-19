@@ -1,7 +1,7 @@
 # Removal
 There are several ways to uninstall AquaLickXV, depending on whether or not you removed the AquaLickXV folder or the `bkup` folder inside.
 ## If you haven't removed the AquaLickXV folder
-1. Make sure you have disabled SIP
+1. Make sure you have [disabled SIP](disabling-sip)!
 2. Open Terminal. Type the following: (replace `/path/to/files` with the path to the AquaLickXV folder. Normally it'll be something like `~/Downloads/AquaLickXV-main`)
 ```
 cd /path/to/files
