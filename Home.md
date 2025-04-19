@@ -5,5 +5,5 @@ The main objective is to expand support for other macOS versions.
 
 ### [Installing](Installation)
 ### [Uninstalling](Removal)
-
+### [Fixing a broken installation](fixing-a-broken-installation)
 
